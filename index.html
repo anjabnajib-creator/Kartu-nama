@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edisi Kamis (53 Kartu) + Kartu Ultah 23 April</title>
+  <style>
+    @page { size: 485mm 325mm; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { background: #e5e2dc; font-family: Georgia, "Times New Roman", serif; color: #2c2825; padding: 16px; }
+    .toolbar { max-width: 960px; margin: 0 auto 16px; background: #fff; border-radius: 10px; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    .toolbar button { background: #2c2825; color: #f7f3eb; border: none; border-radius: 6px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+    .sheet-wrapper { overflow-x: auto; margin-bottom: 24px; }
+    .sheet-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; color: #555; margin: 0 auto 6px; width: 485mm; }
+    .sheet { width: 485mm; height: 325mm; background: #fff; padding: 21mm 13.5mm; display: grid; grid-template-columns: repeat(5, 90mm); grid-template-rows: repeat(5, 55mm); gap: 2mm; page-break-after: always; break-after: page; box-shadow: 0 4px 18px rgba(0,0,0,0.12); }
+    .card { width: 90mm; height: 55mm; background: #f7f3eb; border: 0.25mm dashed #b8b0a3; padding: 5.5mm 6mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+    .card.intro { background: #2c2825; color: #f7f3eb; border-color: #2c2825; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; font-family: "Courier New", Courier, monospace; font-size: 6.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #7d7468; }
+    .card.intro .card-top { color: #c7beb1; }
+    .card-text { font-size: 8.8pt; line-height: 1.48; color: #2c2825; margin: auto 0; padding-right: 2mm; }
+    .card.intro .card-text { color: #f7f3eb; font-size: 9pt; }
+    .card-bottom { display: flex; justify-content: flex-end; font-style: italic; font-size: 7.5pt; color: #7d7468; }
+    .card.intro .card-bottom { color: #c7beb1; }
+    .sheet-bday { width: 485mm; height: 325mm; background: #fff; padding: 24mm 20mm; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 18mm; box-shadow: 0 4px 18px rgba(0,0,0,0.12); }
+    .bday-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10pt; color: #555; text-align: center; line-height: 1.5; }
+    .bday-row { display: flex; gap: 28mm; align-items: flex-start; justify-content: center; }
+    .spread-wrap { display: flex; flex-direction: column; align-items: center; gap: 4mm; }
+    .spread-caption { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 9pt; color: #666; }
+    .spread { width: 110mm; height: 90mm; display: flex; position: relative; border: 0.3mm dashed #b8b0a3; background: #f7f3eb; }
+    .spread::after { content: ""; position: absolute; top: 0; bottom: 0; left: 55mm; border-left: 0.3mm dotted #a59d90; pointer-events: none; }
+    .panel { width: 55mm; height: 90mm; padding: 7mm 6mm; display: flex; flex-direction: column; justify-content: space-between; }
+    .cover { background: #2c2825; color: #f7f3eb; text-align: center; justify-content: center; align-items: center; gap: 4mm; }
+    .cover .eyebrow { font-family: "Courier New", Courier, monospace; font-size: 6pt; letter-spacing: 0.16em; text-transform: uppercase; color: #c7beb1; }
+    .cover .main-date { font-size: 16pt; letter-spacing: 0.04em; line-height: 1.2; }
+    .cover .sub { font-size: 7.5pt; font-style: italic; color: #d6cec2; }
+    .back { background: #f7f3eb; color: #7d7468; justify-content: flex-end; align-items: center; font-family: "Courier New", Courier, monospace; font-size: 5.5pt; letter-spacing: 0.14em; }
+    .eyebrow-dark { font-family: "Courier New", Courier, monospace; font-size: 5.5pt; letter-spacing: 0.14em; text-transform: uppercase; color: #7d7468; }
+    .message { font-size: 7.4pt; line-height: 1.55; margin: auto 0; }
+    .sign { text-align: right; font-style: italic; font-size: 7.5pt; color: #7d7468; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar, .sheet-label { display: none !important; }
+      .sheet-wrapper { overflow: visible; margin: 0; }
+      .sheet, .sheet-bday { box-shadow: none; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div>
+      <strong>Edisi Kamis (53 Kartu Nama) + Kartu Ultah Lipat 23 April</strong><br />
+      <span>4 lembar A3+ Landscape (485 × 325 mm) · Linen 230 gsm (tanpa laminasi) · Aktifkan <em>Background Graphics</em>.</span>
+    </div>
+    <button onclick="window.print()">Simpan PDF / Print</button>
+  </div>
+
+  <!-- LEMBAR 1: KARTU 00 - 24 -->
+  <div class="sheet-wrapper">
+    <div class="sheet-label">Lembar 1 dari 4 — Kartu 00 sampai 24 (9 × 5,5 cm)</div>
+    <div class="sheet">
+      <div class="card intro"><div class="card-top"><span>CATATAN PEMBUKA</span><span>00</span></div><div class="card-text">Isinya 52 kartu buat setahun.<br>Nggak usah dibuka sekaligus—cukup ambil satu tiap Kamis sore ya.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>01 / 52</span></div><div class="card-text">Kamis sore yang pelan. Semoga harimu nggak terlalu riuh hari ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>02 / 52</span></div><div class="card-text">Udah sampai Kamis lagi. Kalau capek, nggak apa-apa banget buat istirahat duluan.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>03 / 52</span></div><div class="card-text">Ini cuma pengingat kecil: kamu nggak harus selalu produktif tiap hari.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>04 / 52</span></div><div class="card-text">Sisa sehari lagi sebelum weekend. Pelan-pelan aja lewatinnya.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>05 / 52</span></div><div class="card-text">Semoga malam ini cukup tenang buat bikin kamu tidur lebih nyenyak.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>06 / 52</span></div><div class="card-text">Nggak perlu buru-buru balas dunia. Ambil napas dulu sebentar.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>07 / 52</span></div><div class="card-text">Kalau minggu ini terasa berat, setidaknya bagian terpanjangnya udah lewat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>08 / 52</span></div><div class="card-text">Buat nemenin sore, siapa tahu hari ini kamu lupa minum air putih.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>09 / 52</span></div><div class="card-text">Nggak ada hal penting yang harus dibalas di kartu ini—cuma mampir bilang semangat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>10 / 52</span></div><div class="card-text">Semoga Bandung hari ini nggak terlalu panas dan nggak terlalu dingin buat kamu.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>11 / 52</span></div><div class="card-text">Kadang hal paling bener buat dilakuin pas suntuk ya cuma makan enak.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>12 / 52</span></div><div class="card-text">Nggak semua hari harus luar biasa. Hari yang biasa-biasa aja juga udah cukup.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>13 / 52</span></div><div class="card-text">Terima kasih udah bertahan sejauh ini di minggu ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>14 / 52</span></div><div class="card-text">Semoga ada satu hal kecil yang bikin kamu senyum tipis hari ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>15 / 52</span></div><div class="card-text">Kalau kepalamu lagi penuh, taruh sebentar ya. Besok lanjut lagi.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>16 / 52</span></div><div class="card-text">Aneh ya, waktu jalan cepat banget, tapi hari-hari yang tenang tetap paling diingat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>17 / 52</span></div><div class="card-text">Beberapa orang tuh cukup ada aja udah bikin hari kerasa lebih ringan.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>18 / 52</span></div><div class="card-text">Nggak apa-apa kalau belum punya semua jawabannya sekarang.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>19 / 52</span></div><div class="card-text">Semoga kamu selalu dikasih ruang buat jadi diri sendiri tanpa harus pura-pura kuat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>20 / 52</span></div><div class="card-text">Hal-hal baik jarang datang dengan ribut. Biasanya pelan-pelan, kayak sore ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>21 / 52</span></div><div class="card-text">Kalau lagi ngerasa tertinggal, inget tiap orang punya jamnya masing-masing.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>22 / 52</span></div><div class="card-text">Dunia boleh rame, tapi semoga isi kepalamu bisa sedikit lebih sunyi malam ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>23 / 52</span></div><div class="card-text">Kadang yang kita butuh bukan solusi, cuma waktu tenang buat bernapas.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>24 / 52</span></div><div class="card-text">Kamu boleh kok nolak hal-hal yang bikin energimu habis.</div><div class="card-bottom">— N</div></div>
+    </div>
+  </div>
+
+  <!-- LEMBAR 2: KARTU 25 - 49 -->
+  <div class="sheet-wrapper">
+    <div class="sheet-label">Lembar 2 dari 4 — Kartu 25 sampai 49 (9 × 5,5 cm)</div>
+    <div class="sheet">
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>25 / 52</span></div><div class="card-text">Nggak ada yang salah dari butuh waktu sendiri buat ngisi ulang baterai.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>26 / 52</span></div><div class="card-text">Semoga minggu depan lebih ramah daripada minggu ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>27 / 52</span></div><div class="card-text">Yang bikin hari terasa hangat biasanya hal-hal kecil yang nggak direncanain.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>28 / 52</span></div><div class="card-text">Jangan lupa kasih apresiasi kecil buat diri sendiri yang udah berusaha hari ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>29 / 52</span></div><div class="card-text">Kalau nanti malam susah tidur, semoga pikirannya nggak lari ke hal-hal yang berat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>30 / 52</span></div><div class="card-text">Pelan juga tetap gerak, kok. Nggak harus lari terus.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>31 / 52</span></div><div class="card-text">Kamis sore itu jam paling pas buat minum sesuatu yang hangat atau manis.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>32 / 52</span></div><div class="card-text">Kalau lagi mager ngobrol, nggak usah dipaksa. Rebahan aja.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>33 / 52</span></div><div class="card-text">Ini teman ngopi atau teman melamun sebentar sebelum malam datang.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>34 / 52</span></div><div class="card-text">Semoga camilan hari ini cukup buat naikin mood dikit.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>35 / 52</span></div><div class="card-text">Langit sore di sini lumayan bagus tadi. Semoga di sana juga sama.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>36 / 52</span></div><div class="card-text">Jangan begadang terus kalau besok nggak ada yang terlalu darurat.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>37 / 52</span></div><div class="card-text">Kadang solusi terbaik itu memang cuma tidur lebih awal.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>38 / 52</span></div><div class="card-text">Selamat mendekati akhir pekan—semoga rencanamu nggak banyak yang bikin capek.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>39 / 52</span></div><div class="card-text">Kalau weekend ini cuma mau di rumah aja, itu juga udah rencana paling enak.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>40 / 52</span></div><div class="card-text">Satu hari lagi, terus boleh santai-santai tanpa mikirin alarm.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>41 / 52</span></div><div class="card-text">Semoga kopi hari ini pas rasanya, nggak terlalu pahit dan nggak terlalu manis.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>42 / 52</span></div><div class="card-text">Anggap aja kartu ini jeda 10 detik dari layar HP.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>43 / 52</span></div><div class="card-text">Dari sini, cuma pengen mastiin kamu tetap baik-baik aja di sana.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>44 / 52</span></div><div class="card-text">Senang bisa kenal kamu dan sesekali ikut denger cerita-ceritamu.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>45 / 52</span></div><div class="card-text">Nggak perlu mikirin harus balas apa. Dibaca aja udah cukup.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>46 / 52</span></div><div class="card-text">Kapan pun kamu butuh tempat cerita tanpa dihakimi, selalu ada di sini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>47 / 52</span></div><div class="card-text">Semoga hal-hal yang lagi kamu usahain sekarang pelan-pelan ketemu jalannya.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>48 / 52</span></div><div class="card-text">Doa baik yang sama kayak minggu-minggu kemarin: semoga kamu selalu sehat dan tenang.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>49 / 52</span></div><div class="card-text">Kamu pantas dapet hal-hal yang sederhana tapi nggak bikin cemas.</div><div class="card-bottom">— N</div></div>
+    </div>
+  </div>
+
+  <!-- LEMBAR 3: KARTU 50 - 52 -->
+  <div class="sheet-wrapper">
+    <div class="sheet-label">Lembar 3 dari 4 — Kartu 50 sampai 52 (9 × 5,5 cm)</div>
+    <div class="sheet">
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>50 / 52</span></div><div class="card-text">Kalau suatu hari kamu bosen sama rutinitas, lihat lagi kartu-kartu kecil ini.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>51 / 52</span></div><div class="card-text">Nggak harus selalu ada kabar besar buat bilang kalau aku masih inget kamu.</div><div class="card-bottom">— N</div></div>
+      <div class="card"><div class="card-top"><span>EDISI KAMIS</span><span>52 / 52</span></div><div class="card-text">Ini kartu terakhir di set ini—tapi semoga hal-hal baik buat kamu nggak pernah habis.</div><div class="card-bottom">— N</div></div>
+    </div>
+  </div>
+
+  <!-- LEMBAR 4: KARTU ULANG TAHUN LIPAT 23 APRIL -->
+  <div class="sheet-wrapper">
+    <div class="sheet-label">Lembar 4 dari 4 — Kartu Ulang Tahun Lipat 23 April (Terbuka 11 × 9 cm · Tertutup 5,5 × 9 cm Portrait)</div>
+    <div class="sheet-bday">
+      <div class="bday-note">
+        <strong>KARTU ULANG TAHUN LIPAT — 23 APRIL</strong><br />
+        Cetak bolak-balik (Sisi Luar &amp; Sisi Dalam), potong garis luar (11 × 9 cm), beri <em>creasing</em> di tengah supaya dilipat rapi jadi 5,5 × 9 cm portrait.
+      </div>
+      <div class="bday-row">
+        <div class="spread-wrap">
+          <div class="spread-caption">Sisi Luar (Kiri: Belakang · Kanan: Sampul Depan)</div>
+          <div class="spread">
+            <div class="panel back"><span>23 · 04 · 2027</span></div>
+            <div class="panel cover">
+              <div class="eyebrow">Edisi Spesial</div>
+              <div class="main-date">23<br>April</div>
+              <div class="sub">buat yang hari ini<br>nambah umur</div>
+            </div>
+          </div>
+        </div>
+        <div class="spread-wrap">
+          <div class="spread-caption">Sisi Dalam (Kiri: Kosong / Tulis Tangan · Kanan: Pesan Utama)</div>
+          <div class="spread">
+            <div class="panel"></div>
+            <div class="panel">
+              <div class="eyebrow-dark">23 April</div>
+              <div class="message">
+                Selamat ulang tahun, Irham.<br><br>
+                Tahun ini mungkin nggak selalu gampang, tapi makasih udah tetap jalan sejauh ini dengan caramu sendiri.<br><br>
+                Semoga di umur yang baru ini, kamu lebih sering ngerasa tenang, ketemu hal-hal baik yang nggak bikin cemas, dan selalu punya ruang buat istirahat tanpa rasa bersalah.
+              </div>
+              <div class="sign">— N</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
